@@ -1,0 +1,8 @@
+.shiny-text {
+  display: inline-block;
+  font-size: 48px;
+  font-weight: 800;
+  font-family: 'Manrope', sans-serif;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}

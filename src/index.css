@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  overflow-x: hidden;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+h1, h2, h3, .logo, .card h3, .channel-name {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+}
+
+p, .subtitle, .card p, .member-card span, .join-btn {
+  font-family: 'Manrope', sans-serif;
+}
